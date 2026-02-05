@@ -1,16 +1,46 @@
-# React + Vite
+# My Courses
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+My Courses is a simple React UI project created as a first mini project to practice
+React fundamentals and core concepts.
 
-Currently, two official plugins are available:
+## About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+This project focuses on learning and practicing:
 
-## React Compiler
+- Component-based architecture in React
+- JSX syntax
+- Rendering components dynamically
+- Passing data via props
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The application displays a list of courses stored as an array of objects.
+Each course is rendered using a reusable Course component.
+The completion status of each course is read from the course object and displayed in the UI:
 
-## Expanding the ESLint configuration
+- A green tag with the text "Completed" for finished courses
+- A red tag with the text "Uncompleted" for unfinished courses
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Tech Stack
+
+- React
+- Vite
+- JavaScript
+- CSS
+
+## Features
+
+- UI-only project (no backend)
+- Fully responsive design
+- Dynamic rendering of course components
+- Visual status indicator for course completion
+
+## Project Purpose
+
+This project was built as a learning exercise and serves as my first React mini project.
+It is mainly intended to practice React basics and understand how components work together.
+
+## Future Improvements
+
+- Add filtering or sorting courses
+- Add more course details
+- Connect to a backend or API
+- Add state management for dynamic updates
